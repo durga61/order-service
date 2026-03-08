@@ -1,6 +1,6 @@
 import time
 
 if __name__ == "__main__":
-    print("Order service running v2...")
+    print("Order service running v3...")
     while True:
         time.sleep(60)
